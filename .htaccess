@@ -1,0 +1,7 @@
+Options -Indexes
+<FilesMatch "^\.|\.(md|sql|sh)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_alias.c>
+    RedirectMatch 404 /\.git
+</IfModule>
